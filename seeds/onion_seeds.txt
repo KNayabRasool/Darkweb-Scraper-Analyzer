@@ -1,0 +1,2 @@
+# Placeholder seeds; replace with legal targets you control or are allowed to test.
+http://exampleonionaddress1234567890.onion/
